@@ -5,7 +5,6 @@ resource_name = "Reverb"
 
 [resource]
 bus/0/volume_db = -8.399651
-bus/0/send = &"FX"
 bus/1/name = &"UI"
 bus/1/solo = false
 bus/1/mute = false

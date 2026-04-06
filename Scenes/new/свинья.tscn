@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://digb753y37dnu"]
+
+[ext_resource type="Texture2D" uid="uid://7sfo0yocjvq1" path="res://Images/Eatable/Pig.png" id="1_2ana8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dgoun"]
+radius = 11.0
+height = 46.0
+
+[node name="свинья" type="RigidBody2D" unique_id=336426792]
+gravity_scale = 0.0
+
+[node name="Pig" type="Sprite2D" parent="." unique_id=1964876395]
+texture = ExtResource("1_2ana8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355959221]
+position = Vector2(0, 5)
+shape = SubResource("CapsuleShape2D_dgoun")

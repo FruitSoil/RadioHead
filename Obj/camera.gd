@@ -1,6 +1,6 @@
 extends Camera2D
 
-@export var target: Node2D
+@onready var target: Node2D = %Player
 var shake_power = 0
 var shake_dying = 0
 

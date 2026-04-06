@@ -13,7 +13,7 @@ var cooldown_weapon = 0.12
 var reload_time = 1
 var miss_chance = 15 ## В процентах
 
-var reload
+var reload: bool
 var cooldown: float
 var invinsible = false
 var in_dialogue: bool = false
@@ -39,6 +39,8 @@ func _physics_process(delta: float) -> void:
 	look_at(get_global_mouse_position())
 	if cooldown > 0:
 		cooldown -= delta
+	if HP > 5:
+		HP = 5
 	
 	if !reload:
 		match current_weapon:

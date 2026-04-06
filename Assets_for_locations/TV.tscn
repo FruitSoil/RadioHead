@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bkj34jhvlqnnp"]
+
+[ext_resource type="Texture2D" uid="uid://c24eqd0gxvxbn" path="res://Images/asseti/tv.png" id="1_yhg61"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0oesp"]
+size = Vector2(50, 48)
+
+[node name="TV" type="StaticBody2D" unique_id=1278708396]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1509799760]
+shape = SubResource("RectangleShape2D_0oesp")
+
+[node name="TableChairsDark" type="Sprite2D" parent="." unique_id=307386355]
+position = Vector2(0, -1)
+scale = Vector2(2, 2)
+texture = ExtResource("1_yhg61")
