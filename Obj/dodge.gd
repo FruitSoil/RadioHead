@@ -7,7 +7,6 @@ func set_type(type_give: int):
 	print(type)
 
 func _ready() -> void:
-	$Label/ColorRect.size.x = $Label.size.x
 	await get_tree().process_frame
 	if type == 1:
 		print("miss!")
@@ -17,6 +16,7 @@ func _ready() -> void:
 		print("huiss!")
 		$Label.text ="weapon."
 		$Label.add_theme_color_override("font_color",Color("2e9bf1ff"))
+	$Label/ColorRect.size.x = $Label.size.x
 	var twm = create_tween().set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	var twp = create_tween().set_trans(Tween.TRANS_LINEAR).set_ease(Tween.EASE_OUT)
 	twm.tween_property($Label,"position", Vector2(0,30),1.6)

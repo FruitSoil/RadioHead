@@ -6,7 +6,9 @@ func _ready() -> void:
 	$area/CollisionShape2D.disabled = true
 	match type:
 		"rifle":
-			$Sprite.texture = load("uid://bhw6awiirxqa0")
+			$Sprite.texture = load("res://Images/GUN24_side.png")
+		"superhots":
+			$Sprite.texture = load("res://Images/ShotGun_Side.png")
 	await get_tree().create_timer(0.3).timeout
 	$area/CollisionShape2D.disabled = false
 
@@ -23,7 +25,7 @@ func _on_area_area_entered(area: Area2D) -> void:
 func move():
 	var rot = randf_range(-360,360)
 	var vector = Vector2(cos(rot), sin(rot))
-	apply_central_impulse(vector * randi_range(500,1000))
+	apply_central_impulse(vector * randi_range(500,750))
 	angular_velocity += randf_range(-180,180)
 
 func _on_area_body_entered(body: Node2D) -> void:

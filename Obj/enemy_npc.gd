@@ -85,6 +85,7 @@ func shoot_logic(_delta):
 		rotation = lerp_angle(rotation, dir_to_player.angle(), rotation_speed * _delta)
 		
 		if can_shoot:
+			$Weapon/Shoot.play()
 			spawn_bullet()
 
 func spawn_bullet():
@@ -125,7 +126,9 @@ func _on_patrol_timer_timeout():
 
 func additional_reaction():
 	if cur_state == state.IDLE: 
-		rotation_degrees += 90
+		cur_state = state.SHOOT
+		await get_tree().create_timer(0.1).timeout
+		look_at(%Player.global_position)
 
 func additional():
 	$Weapon/sprite.visible = false

@@ -10,15 +10,15 @@ enum types {Enemy_light,Enemy_solid,Enemy_fat,Friend_skuf,Friend_yakuza}
 func _ready() -> void:
 	match visual_type:
 		types.Enemy_light:
-			$Sprite.texture = load("uid://dx7cr8u8li247")
+			$Sprite.texture = load("res://Images/Characterss/Character_EvilNPC1.1.png")
 		types.Enemy_solid:
-			$Sprite.texture = load("uid://p6wjcvsr4xfc")
+			$Sprite.texture = load("res://Images/Characterss/Character_EvilNPC2.1.png")
 		types.Enemy_fat:
-			$Sprite.texture = load("uid://couqft01abgn")
+			$Sprite.texture = load("res://Images/Characterss/Character_EvilNPC3.1.png")
 		types.Friend_skuf:
-			$Sprite.texture = load("uid://dcoqx7wqw68ti")
+			$Sprite.texture = load("res://Images/Characterss/Character_NPC4.1.png")
 		types.Friend_yakuza:
-			$Sprite.texture = load("uid://w06cklh6rjhq")
+			$Sprite.texture = load("res://Images/Characterss/Character_NPC5.1.png")
 
 func _on_area_area_entered(area: Area2D) -> void:
 	if area.has_meta("Bullet"):
@@ -29,6 +29,11 @@ func _on_area_area_entered(area: Area2D) -> void:
 			additional_reaction()
 	if area.has_meta("melee"):
 		HP -= area.get_meta("dmg", 0)
+		$Damage.emitting = true
+		check_hp()
+		additional_reaction()
+	if area.has_meta("bulletenemy"):
+		HP -= 50
 		$Damage.emitting = true
 		check_hp()
 		additional_reaction()

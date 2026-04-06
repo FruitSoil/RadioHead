@@ -5,6 +5,11 @@ var moving = true
 var dodge = false
 const miss = preload("res://Obj/dodge.tscn")
 
+func _ready() -> void:
+	$CollisionShape2D.disabled = true
+	await get_tree().create_timer(0.04).timeout
+	$CollisionShape2D.disabled = false
+
 func _physics_process(delta: float) -> void:
 	if moving:
 		position += transform.x * speed * delta

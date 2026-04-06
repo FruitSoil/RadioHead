@@ -3,9 +3,12 @@ extends Node2D
 @export var speed = 200
 var moving = true
 var dodge = false
+var tag = 0
 const miss = preload("res://Obj/dodge.tscn")
 
 func _physics_process(delta: float) -> void:
+	if tag == 1:
+		speed = lerpf(speed, 100, 0.5)
 	if moving:
 		position += transform.x * speed * delta
 

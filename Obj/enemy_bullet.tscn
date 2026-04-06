@@ -47,7 +47,7 @@ collision_layer = 4
 collision_mask = 7
 script = ExtResource("1_mqn3a")
 metadata/dmg = 15
-metadata/Bullet_enemy = false
+metadata/bulletenemy = false
 
 [node name="partsd" type="CPUParticles2D" parent="." unique_id=268339862]
 amount = 128

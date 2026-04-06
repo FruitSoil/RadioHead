@@ -1,12 +1,13 @@
 [gd_scene format=3 uid="uid://cbni1sbtybff0"]
 
 [ext_resource type="Script" uid="uid://db5pcrd630jlf" path="res://Obj/cursor.gd" id="1_5adxh"]
-[ext_resource type="Texture2D" uid="uid://vefv530fx70a" path="res://Images/Plaseholder/asDASKopDKPASDPASIJDI)ADIOPASd.png" id="2_q2gtl"]
+[ext_resource type="Texture2D" uid="uid://clcb8qho6s156" path="res://Images/Лупа.png" id="2_q2gtl"]
 
 [node name="Cursor" type="Node2D" unique_id=279435976]
+modulate = Color(0, 1, 0, 1)
 script = ExtResource("1_5adxh")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=221055220]
 z_index = 999
-scale = Vector2(4, 4)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("2_q2gtl")

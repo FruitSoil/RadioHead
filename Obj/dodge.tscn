@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://q4ckxg37f3vo" path="res://Obj/dodge.gd" id="1_lg38k"]
 [ext_resource type="FontFile" uid="uid://hf34ttnqsoma" path="res://Other/Westhorn-Italic.otf" id="2_fshrr"]
+[ext_resource type="AudioStream" uid="uid://c331v8hcvsmvb" path="res://Audio/FX/miss.mp3" id="3_abt0n"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_lg38k"]
 light_mode = 1
@@ -34,5 +35,11 @@ offset_left = -57.60897
 offset_top = -18.5
 offset_right = 62.049973
 offset_bottom = 15.211853
+grow_horizontal = 2
+grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)
 color = Color(0, 0, 0, 0.4392157)
+
+[node name="miss" type="AudioStreamPlayer2D" parent="." unique_id=1654148324]
+stream = ExtResource("3_abt0n")
+autoplay = true
